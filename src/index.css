@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #0e2450;
+  background: #f7fafc;
+  --background: 210 33% 98%;
+  --foreground: 221 70% 18%;
+  --primary: 197 79% 40%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 197 64% 94%;
+  --secondary-foreground: 221 70% 18%;
+  --destructive: 0 72% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 214 13% 51%;
+  --accent: 197 64% 94%;
+  --accent-foreground: 221 70% 18%;
+  --border: 210 22% 92%;
+  --input: 210 22% 92%;
+  --ring: 197 79% 40%;
+  --radius: 0.75rem;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-weight: 400;
+  scroll-behavior: smooth;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+::selection { color: #fff; background: #1587b7; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
